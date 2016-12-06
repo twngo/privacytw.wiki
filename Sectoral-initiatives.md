@@ -28,6 +28,10 @@ Are there laws/legal provisions addressing cyber crimes? If yes, Under which gov
 
 Do these contain provisions allowing access and collection of data by law　enforcement/authorized authorities?
 
+台灣目前尚無專法處理網路電腦犯罪事件，雖刑法新增定「妨害電腦使用罪」專章
+
+依內政部警政署2015年1-6月的統計數據，台灣電腦網路犯罪發生數主要為「詐欺」1,850件（占30.75％）最多，「妨害電腦使用」1,395件（占23.19％）次之，「侵害智慧財產權」1,032件（占17.15％）居第3。執法機關為打擊網路電腦犯罪，與網路業者合作**「緊急封鎖被盜用帳號」**機制，並與**國外網站業者**合作掃蕩查緝各類網路犯罪案件。(警政統計通報資料)
+
 ### Encryption
 
 Are there limitations to what techniques people can lawfully use to protect themselves? Eg is encryption regulated (need to register for use) or banned?
@@ -35,7 +39,9 @@ Licensing of industry
 
 What obligations are imposed on the telecommunication industry under　licensing agreements, these may include: modification of networks, providing direct access,enabling decryption of encrypted communications, etc. 這條看不懂
 
-### E-governance/digital agenda
+台灣似無相關管制
+
+### E-governance/digital agenda 數位E化政府 
 
 Is the government promoting an "e-governance" agenda? This could include, for example, making access to government information and services through an online portal.
 
@@ -48,6 +54,9 @@ Is the government promoting an "e-governance" agenda? This could include, for ex
   Have any privacy concerns been raised over the egovernment programme?
 
   Are national data protection or privacy standards applicable to the government?
+
+「我的E政府」網站（http://www.gov.tw/know_us.htm)，尚無使用SSL/HTTPS連線加密保護，其為國家發展委員會規劃維護，以作為民眾查詢了解政府政策計畫、工作業務與公開資訊的入口網站。但目前該網站成效不佳，只是一個入口門面,對政府各機關的資訊根本未加以整理協調，僅提供基本的新聞推送與機關名錄，根本無法扮演讓民眾只要進入e政府入口網即可清楚方便地找到所需的公務資訊。 
+
 
 行政院數位國家方案？內容到底是什麼
 
