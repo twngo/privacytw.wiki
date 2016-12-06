@@ -64,4 +64,5 @@ Does your country have a biometric voter registration system?
 ### SIM card registration
 Are there requirements to register SIM cards and other communications registration requirements? Is biometrics involved?
 
+手機門號數，普及？ 市話數？
 主管行動電信業務國家傳播通訊委員會會：申辦手機門號（含預付卡）須備雙證件(本國國民與外國人士偕同) 法規來源不明 尚無涉及生物特徽之登錄
