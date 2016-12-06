@@ -9,6 +9,9 @@ Even if the country does not have a data protection law, that is also an importa
 台灣在2010年修正了1995年通過的《電腦處理個人資料保護法》，當時之立法背景為因為國家欲成立「亞太營運中心」之上位政策，參考[OECD Guidelines on the Protection of Privacy and Transborder Flows of Personal Data](https://www.oecd.org/sti/ieconomy/oecdguidelinesontheprotectionofprivacyandtransborderflowsofpersonaldata.htm)之八大原則訂定。2010年之修法，則擴大了個人資料的保護範疇，不再僅限於「電腦處理」的個人資料，規範約束對像也不再僅限於過去會涉及大量收集用戶個資的特定產業，而是不管是個人或組織，公部門或私人企業，都必須在本法的約束下來收集處理使用個人資料。
 
 #### Accountability mechanisms 問責機制
+
+雖然台灣對於個人資料的立法保護堪稱先行，但光只有法條通過，並無法確認人民的個人資料便足以得到保護，尤其是政府機制當中並無設置受理處理相關事務的專責機構，如在加拿大設有隱私保護司，歐盟亦有個人資料與隱私保護專員辦公室，這些機關都可以事先針對政府或企業大規模的個資收集計畫提供建議或批評，定期發表個資隱私事件的現況報告，針對嚴重個資侵害主動進行調查等職權任務。因此在台灣，個資法僅能被動在權利受害之後，被用來進行司法救濟，欠缺事先預防與事後系統化檢討改善的設計機制。 
+
 i. Habeas Data/subject access requests
  - Is there a law in the country that allows (specifically) a person affected to find out what information is held about themselves? (This is sometimes called Habeus Data, or a Subject Access Request). 應是沒有吧
 
