@@ -34,7 +34,8 @@ Are there limitations to what techniques people can lawfully use to protect them
 Licensing of industry
 
 What obligations are imposed on the telecommunication industry under　licensing agreements, these may include: modification of networks, providing direct access,enabling decryption of encrypted communications, etc. 這條看不懂
-E-governance/digital agenda
+
+### E-governance/digital agenda
 
 Is the government promoting an "e-governance" agenda? This could include, for example, making access to government information and services through an online portal.
 
