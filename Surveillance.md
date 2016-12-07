@@ -30,9 +30,11 @@ Are there laws or legal provisions that allow the surveillance of communications
 
 Are there directives/orders from the executive (president, royalty, prime minister) authorizing interception or access by law enforcement or authorized authorities? Under what circumstances can these powers be used?
 
-Are there are any bills that are currently being considered that would have an effect on privacy and surveillance (for example, expanding the investigative powers of various government agencies)?
+Are there are any **bills that are currently being considered** that would have an effect on privacy and surveillance (for example, expanding the investigative powers of various government agencies)?
 
-資通安全法草案
+台灣《資通安全法草案》、《數位滙流法？》
+
+（註：從PI與相關在地合作團體於UN UPR/ICCPR 審查提交的內容來推斷，此部份可能其觀察預測該國近期隱法治動態的重點範圍）
 
 #### Surveillance actors
 
