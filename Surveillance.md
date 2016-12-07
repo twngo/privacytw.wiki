@@ -1,4 +1,5 @@
 ### Surveillance　監控
+[EFF 拉美跨國比較研究](https://necessaryandproportionate.org/americas-reports/who-can-spy-on-us)
 #### Surveillance laws
 ? （電信服務與網路服務）適用法律與處理程序
 ? 政府主管機關（交通部郵電司/國家通訊傳播委員會）的職權劃分 
@@ -55,7 +56,9 @@ ii. Law enforcement What law enforcement agencies are empowered by the law to mo
 
  - What are the limitations to the communications they can monitor?
 
-可執行電信通訊監控的行政機關部門：國安局、內政部警政署、內政部海巡署、法務部調查局、各地地檢署、高檢署　
+可執行電信通訊監控的行政機關部門：國安局、內政部警政署、內政部海巡署、法務部調查局、各地地檢署、高檢署、司法警察、（國防單位？）、（交通部郵電司、NCC？）
+
+主要的電信業者/ISP 介紹
 
 #### Surveillance capabilities
 What do we know about the technical surveillance capabilities of the country? Ways of answering this include looking at specific examples, eg what requests have come to light for the quote/purchase/delivery of surveillance technologies?
