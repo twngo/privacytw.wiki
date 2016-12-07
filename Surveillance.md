@@ -12,7 +12,11 @@ Are there laws or legal provisions that allow the surveillance of communications
 
 [電信法]（）：　含電信與網路業者
 
-flowchart ?
+傳統電信(硬體/公共資源事先審核取得執照，政府介入管束最多)：電話內容，簡訊
+
+網路服務（軟體/無需先取得核可執照）： Over the Top (OTT) communications -> both metadata contents of communications
+
+(online)tracking/ geo location
 
 Are there directives/orders from the executive (president, royalty, prime minister) authorizing interception or access by law enforcement or authorized authorities? Under what circumstances can these powers be used?
 
