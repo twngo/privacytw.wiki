@@ -64,5 +64,7 @@ Does your country have a biometric voter registration system?
 ### SIM card registration
 Are there requirements to register SIM cards and other communications registration requirements? Is biometrics involved?
 
-手機門號數，普及？ 市話數？
+* [資策會2014年抽樣調查]（http://www.find.org.tw/market_info.aspx?n_ID=8303）推估全台12歲以上7成人口（約1,432萬人）持有智慧型手機或平板電腦
+* 行動電話普及率
+
 主管行動電信業務國家傳播通訊委員會會：申辦手機門號（含預付卡）須備雙證件(本國國民與外國人士偕同) 法規來源不明 尚無涉及生物特徽之登錄
