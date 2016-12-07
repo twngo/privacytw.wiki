@@ -1,4 +1,4 @@
-[香港立法會《截取通訊及監察條例》相關質詢]（http://www.info.gov.hk/gia/general/201504/29/P201504290533.htm）
+[香港立法會《截取通訊及監察條例》相關質詢](http://www.info.gov.hk/gia/general/201504/29/P201504290533.htm)
 
 [國發會電子化政府](http://www.ndc.gov.tw/Content_List.aspx?n=228F1362E45E0B89)
 
