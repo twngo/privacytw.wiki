@@ -30,6 +30,11 @@ Are there laws or legal provisions that allow the surveillance of communications
 
 (online)tracking/ geo location
 
+司法院[核發通訊監察案件情形－線路種類]統計資料(http://www.judicial.gov.tw/juds/),目前依據「線路」種類進行的統計,共分作以下八類:(1)市話、手機門號;(2)行動通訊國際識別碼(IMEI);(3)國際行動用戶辨識碼(IMSI);(4)Hinet 非對稱數位用戶線路帳號(Hinet 之 ADSL 用戶帳號);(5)網路電話帳號(Skype);(6)電子郵件帳號(E-mail 帳號);(7)網際網路通訊協定(IP);(8)其他。==> 圖表整理
+
+國安單位與一般執法機關的規範與程序是否不同
+
+
 Are there directives/orders from the executive (president, royalty, prime minister) authorizing interception or access by law enforcement or authorized authorities? Under what circumstances can these powers be used?
 
 Are there are any **bills that are currently being considered** that would have an effect on privacy and surveillance (for example, expanding the investigative powers of various government agencies)?
