@@ -1,3 +1,8 @@
+
+[Zambia: Internet censorship during the 2016 general elections?](https://ooni.torproject.org/post/zambia-election-monitoring/): Network landscape and internet penetration
+
+[OONI Explorer: Taiwan](https://explorer.ooni.torproject.org/country/TW)
+
 [Upturn What ISP Can see](https://www.teamupturn.com/static/reports/2016/what-isps-can-see/files/Upturn%20-%20What%20ISPs%20Can%20See%20v.1.0.pdf)
 
 [TWNIC2015 年台灣寬頻網路使用調查報告](http://www.twnic.net.tw/download/200307/20150901e.pdf)
