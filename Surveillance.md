@@ -34,6 +34,7 @@ Are there laws or legal provisions that allow the surveillance of communications
 司法院[核發通訊監察案件情形－線路種類]統計資料(http://www.judicial.gov.tw/juds/),目前依據「線路」種類進行的統計,共分作以下八類:(1)市話、手機門號;(2)行動通訊國際識別碼(IMEI);(3)國際行動用戶辨識碼(IMSI);(4)Hinet 非對稱數位用戶線路帳號(Hinet 之 ADSL 用戶帳號);(5)網路電話帳號(Skype);(6)電子郵件帳號(E-mail 帳號);(7)網際網路通訊協定(IP);(8)其他。==> 圖表整理
 
 國安單位與一般執法機關的規範與程序是否不同
+[國家情報工作法](http://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0020041)：該法問題－－情報機關的定義過於寬鬆（第３條），除國安單位外，> 行政院海岸巡防署、國防部政治作戰局、國防部憲兵指揮部、內政部警政署、內政部移民署及法務部調查局等機關（構），於其主管之有關國家情報事項範圍內，視同情報機關。
 
 
 Are there directives/orders from the executive (president, royalty, prime minister) authorizing interception or access by law enforcement or authorized authorities? Under what circumstances can these powers be used?
