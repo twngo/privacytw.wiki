@@ -1,3 +1,6 @@
+issue of 'direct access' [ The NSA’s Global Internet Surveillance](https://www.aclu.org/infographic/abyss-nsas-global-internet-surveillance?redirect=nsa-comic) : :NSA "UPSTREAM" mass surveillance 
+
+
 
 [Zambia: Internet censorship during the 2016 general elections?](https://ooni.torproject.org/post/zambia-election-monitoring/): Network landscape and internet penetration
 
