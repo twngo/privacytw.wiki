@@ -36,6 +36,7 @@ Are there laws or legal provisions that allow the surveillance of communications
 國安單位與一般執法機關的規範與程序是否不同
 [國家情報工作法](http://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0020041)：該法問題－－情報機關的定義過於寬鬆（第３條），除國安單位外，> 行政院海岸巡防署、國防部政治作戰局、國防部憲兵指揮部、內政部警政署、內政部移民署及法務部調查局等機關（構），於其主管之有關國家情報事項範圍內，視同情報機關。
 
+??'direct access'問題
 
 Are there directives/orders from the executive (president, royalty, prime minister) authorizing interception or access by law enforcement or authorized authorities? Under what circumstances can these powers be used?
 
