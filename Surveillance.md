@@ -23,7 +23,10 @@ Are there laws or legal provisions that allow the surveillance of communications
 > 資料。
 > 前項機關對其傳遞個人資料之正確性，應負責任。
 
-[電信法]（）：　含電信與網路業者
+[電信法]（http://law.moj.gov.tw/LawClass/LawAllIf.aspx?PCode=K0060001）：
+> 電信事業或其服務人員對於電信之有無及其內容，應嚴守秘密，退職人員，亦同。前項**依法律規定查詢者不適用之**；電信事業處理有關機關 (構) 查詢通信紀錄及使用者資料之作業程序，由電信總局訂定之。電信事業用戶查詢本人之通信紀錄，於電信事業之電信設備系統技術可行，並支付必要費用後，電信事業應提供之，不受第一項規定之限制；電信事業用戶查詢通信紀錄作業辦法，由電信總局訂定之。
+由《電信法》第７條規定觀之，其開了大門給所謂的「依法律規定查詢者」則電信業者則無守密與保護用戶個資私密之義務。
+
 
 傳統電信(硬體/公共資源事先審核取得執照，政府介入管束最多)：電話內容，簡訊
 
@@ -34,7 +37,12 @@ Are there laws or legal provisions that allow the surveillance of communications
 司法院[核發通訊監察案件情形－線路種類]統計資料(http://www.judicial.gov.tw/juds/),目前依據「線路」種類進行的統計,共分作以下八類:(1)市話、手機門號;(2)行動通訊國際識別碼(IMEI);(3)國際行動用戶辨識碼(IMSI);(4)Hinet 非對稱數位用戶線路帳號(Hinet 之 ADSL 用戶帳號);(5)網路電話帳號(Skype);(6)電子郵件帳號(E-mail 帳號);(7)網際網路通訊協定(IP);(8)其他。==> 圖表整理
 
 國安單位與一般執法機關的規範與程序是否不同
-[國家情報工作法](http://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0020041)：該法問題－－情報機關的定義過於寬鬆（第３條），除國安單位外，> 行政院海岸巡防署、國防部政治作戰局、國防部憲兵指揮部、內政部警政署、內政部移民署及法務部調查局等機關（構），於其主管之有關國家情報事項範圍內，視同情報機關。
+[國家情報工作法](http://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0020041)：該法問題－－情報機關的定義過於寬鬆（第３條），除國安單位外，> 行政院海岸巡防署、國防部政治作戰局、國防部憲兵指揮部、內政部警政署、內政部移民署及法務部調查局等機關（構），於其主管之有關國家情報事項範圍內，視同情報機關。而該法在第7條部份則規定在三種要件之下可進行情資情報收集分𥝚析：
+> 一、涉及國家安全或利益之大陸地區或外國資訊。
+> 二、涉及內亂、外患、洩漏國家機密、外諜、敵諜、跨國性犯罪或國內外恐怖份子之滲透破壞等資訊。
+> 三、其他有關總體國情、國防、外交、兩岸關係、經濟、科技、社會或重大治安事務等資訊。
+而對中華民國國民（指設有戶籍者），𢰨情報機關𧁈其應以專法規範，因目前尚無專法，故《通訊保障及監察法》等**相關法令**。
+而對外國人（含大陸地區人民）不但其保障規範闕如，還授權主管機關可𧁈對其實施查（約）訪。但此條法令充滿不明確性，容易造成情報機關任意解釋，不僅傷害外國人士的通訊言訊與隱私保護，且可能擴權而造成其對本國國民𠝥在跨國通訊上的介入監控。
 
 ??'direct access'問題
 
@@ -58,9 +66,13 @@ ii. Law enforcement What law enforcement agencies are empowered by the law to mo
 
  - What are the limitations to the communications they can monitor?
 
-可執行電信通訊監控的行政機關部門：國安局、內政部警政署、內政部海巡署、法務部調查局、各地地檢署、高檢署、司法警察、（國防單位？）、（交通部郵電司、NCC？）
+可「下令」執行電信通訊監控的行政機關部門：＝》《國家情報工作法》第3條之授權：除國安單位外，行政院海岸巡防署、國防部政治作戰局、國防部憲兵指揮部、內政部警政署、內政部移民署及法務部調查局等機關（構）。
 
-主要的電信業者/ISP 介紹
+「受令」協助執行電話電信網路監控的行為者：電信網路的主管機關（交通部郵電司、NCC？）、電信業者、網路連線服務供應商ISP、網路內容供應商ICP,OTT服務商等。 
+
+#### 台灣本地主要電信業者/ISP 介紹
+
+[台灣網際網路交換中心上列出之ＩＳＰ業者」（http://www.twix.net/member.html），目前共有１９家。而根據哈佛大學2011年發佈的[全球網𪆽路複雜程度研究報告]（http://cyber.harvard.edu/netmaps/geo_map_home.php?cc=TW）(complexity of the network of autonomous systems within the country),台灣在全球１５６個國家內，其複雜度排名倒數第四。這個數字意謂著，由少數的ＩＳＰ（ＡＳ）上網供應者提供了台灣國內𦄓𦄓𦄓絕大比例上網用戶的連線需求。換言之，若欲對於網路活動進行監控，𨪱其容易度相對簡單；從防禦角度來看，敵對方也更容對ＩＳＰ（ＡＳ）發動集中攻擊而造成網內生態嚴重的癱瘓斷網。
 
 #### Surveillance capabilities
 What do we know about the technical surveillance capabilities of the country? Ways of answering this include looking at specific examples, eg what requests have come to light for the quote/purchase/delivery of surveillance technologies?
