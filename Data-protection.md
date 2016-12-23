@@ -29,7 +29,7 @@ iv. Data breaches: case law 個資指標性案件？
 Are there any cases in which large amounts of personal data have been leaked to the public? For example, hacks of government databases, or publication of personal data.
 
 台灣的個人資料保護法規與現況
-＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+==========================
 
 [個人資料處理法]（http://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=I0050021）
 
