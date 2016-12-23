@@ -64,11 +64,11 @@ Are there any examples of surveillance that have come to light, either through t
 互聯網監控（不明的法制狀態）
 《通保法》所含蓋的範圍之所以未包括今日人際通訊中使用量最大的互聯網通訊，因為目前行政部門法務部**片面之限縮解釋**，該法在數位與電信監控上規範與保障對像，僅限於:「利用電信設備發送、儲存、傳輸或接收符號、文字、影像、聲音或其他信息之有線及無線電信。」而網際網路平臺提供者(Internet Platform Provider,IPP)、網際網路內容提供者(Internet Content Provider,ICP)、網際應用服務提供者(Application Service Provider,ASP),**非屬電信法第2條第5款所稱之電信事業**,....調取時自無需適用通保法調取通信紀錄之相關規定。從執法者此種見解觀點可推斷，行政機關對於Over the Top (OTT) communications（如skype, facebook message, line）均主張無須採《通保法》的法官保留原則，警檢單位主觀認定「符合」犯罪嫌疑要件成立後，逕向網路業者索取當事人帳戶之個人使用資料、通訊內容存檔與通訊活動的元數據。
 
-進一步從上稱[電信法]（http://law.moj.gov.tw/LawClass/LawAllIf.aspx?PCode=K0060001） 觀之：其雖規定：「電信事業或其服務人員對於電信之有無及其內容，應嚴守秘密，退職人員，亦同。前項**依法律規定查詢者不適用之**；電信事業處理有關機關 (構) 查詢通信紀錄及使用者資料之作業程序，由電信總局訂定之。」（《電信法》第７條）。這條法規開了一扇大門，讓所謂的「依法律規定查詢者」，電信業者則無守密與保護用戶個資私密之義務。
+進一步從上稱[電信法](http://law.moj.gov.tw/LawClass/LawAllIf.aspx?PCode=K0060001)觀之：其雖規定：「電信事業或其服務人員對於電信之有無及其內容，應嚴守秘密，退職人員，亦同。前項**依法律規定查詢者不適用之**；電信事業處理有關機關 (構) 查詢通信紀錄及使用者資料之作業程序，由電信總局訂定之。」（《電信法》第７條）。這條法規開了一扇大門，讓所謂的「依法律規定查詢者」，電信業者則無守密與保護用戶個資私密之義務。
 
 台灣雖有《個人資料保護法》作為對公務機關與非公務機關在「蒐集、處理及利用」個人資料上予以法令規範，避免人格權受侵害。然而該法卻以告之同意將**妨害公務機關執行法定職務**之規定，讓許多公務機關主張其對互聯網監控之用戶使用資料收集，仍為執行其法定職務，而大開了《個資法》原本欲保護個資合理使用的保護後門。
 
-![surveillance-tw](https://github.com/twngo/privacytw/surveillance-tw.png)
+![surveillance-tw](https://github.com/twngo/privacytw/blob/master/surveillance-tw.png?raw=true)
 
 除了行政部門擴權解釋其無須依法即可對人民在互聯網之個人資料與通訊記錄進行取調監控外，國安體系的情報監控也是一大問題。前面所提的，皆指依《通保法》之「犯罪」聲請監察，由法官依職權核發。然而若以蒐集外國勢力或境外敵對勢力「情報」之必要者聲請監察，由國家情報機關首長（即國家安全局局長）核發，每次不得逾1年。
 
@@ -84,7 +84,7 @@ Are there any examples of surveillance that have come to light, either through t
 現行監察「線路」種類分為以下八類:(1)市話、手機門號;(2)行動通訊國際識別碼(IMEI);(3)國際行動用戶辨識碼(IMSI);(4)Hinet 非對稱數位用戶線路帳號(Hinet 之 ADSL 用戶帳號);(5)網路電話帳號(Skype);(6)電子郵件帳號(E-mail 帳號);(7)網際網路通訊協定(IP);(8)其他。其中數量以聲請(1)市話、手機門號即佔約90%(2)行動通訊國際識別碼(IMEI)佔8％。
 
 //###  互聯網ＩＳＰ與網路基礎建置
-[台灣網際網路交換中心上列出之[ＩＳＰ業者]（http://www.twix.net/member.html） ，目前共有１９家。根據哈佛大學2011年發佈的[全球網路複雜程度研究報告]（http://cyber.harvard.edu/netmaps/geo_map_home.php?cc=TW） (complexity of the network of autonomous systems within the country),台灣在全球１５６個國家內，其互聯網基礎設施的複雜度排名倒數第四。這個數字意謂著，台灣國內絕大比例上網用戶連線需求僅由少數的ＩＳＰ（ＡＳ）所掌控。換言之，若欲對於網路活動進行監控，其技術部署程度相對簡單；（從防禦角度來看，敵方若對大型ＩＳＰ發動攻擊，即會造成台灣互聯網嚴重癱瘓的阻斷效果）。
+[台灣網際網路交換中心上列出之[ＩＳＰ業者](http://www.twix.net/member.html)，目前全台共有１９家。根據哈佛大學2011年發佈的[全球網路複雜程度研究報告]（http://cyber.harvard.edu/netmaps/geo_map_home.php?cc=TW）：complexity of the network of autonomous systems within the country),台灣在全球１５６個國家內，其互聯網基礎設施的複雜度排名倒數第四。這個數字意謂著，台灣國內絕大比例上網用戶連線需求僅由少數的ＩＳＰ（ＡＳ）所掌控。換言之，若欲對於網路活動進行監控，其技術部署程度相對簡單；（從防禦角度來看，敵方若對大型ＩＳＰ發動攻擊，即會造成台灣互聯網嚴重癱瘓的阻斷效果）。
 
 ??'direct access'問題
 
