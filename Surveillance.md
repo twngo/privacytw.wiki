@@ -84,7 +84,7 @@ Are there any examples of surveillance that have come to light, either through t
 現行監察「線路」種類分為以下八類:(1)市話、手機門號;(2)行動通訊國際識別碼(IMEI);(3)國際行動用戶辨識碼(IMSI);(4)Hinet 非對稱數位用戶線路帳號(Hinet 之 ADSL 用戶帳號);(5)網路電話帳號(Skype);(6)電子郵件帳號(E-mail 帳號);(7)網際網路通訊協定(IP);(8)其他。其中數量以聲請(1)市話、手機門號即佔約90%(2)行動通訊國際識別碼(IMEI)佔8％。
 
 //###  互聯網ＩＳＰ與網路基礎建置
-[台灣網際網路交換中心上列出之[ＩＳＰ業者](http://www.twix.net/member.html)，目前全台共有１９家。根據哈佛大學2011年發佈的[全球網路複雜程度研究報告]（http://cyber.harvard.edu/netmaps/geo_map_home.php?cc=TW）：complexity of the network of autonomous systems within the country),台灣在全球１５６個國家內，其互聯網基礎設施的複雜度排名倒數第四。這個數字意謂著，台灣國內絕大比例上網用戶連線需求僅由少數的ＩＳＰ（ＡＳ）所掌控。換言之，若欲對於網路活動進行監控，其技術部署程度相對簡單；（從防禦角度來看，敵方若對大型ＩＳＰ發動攻擊，即會造成台灣互聯網嚴重癱瘓的阻斷效果）。
+[台灣網際網路交換中心上列出之[ＩＳＰ業者](http://www.twix.net/member.html)，目前全台共有１９家。根據哈佛大學2011年發佈的[全球網路複雜程度研究報告]（http://cyber.harvard.edu/netmaps/geo_map_home.php?cc=TW）,其意指：一個國家在網路設施上自治系統（autonomous systems）的集中或分散程度。台灣在全球１５６個國家內，其互聯網基礎設施的複雜度排名倒數第四。這個數字意謂著，台灣國內絕大比例上網用戶連線需求僅由少數的ＩＳＰ（ＡＳ）所掌控。換言之，若欲對於網路活動進行監控，其技術部署程度相對簡單；（從防禦角度來看，敵方若對大型ＩＳＰ發動攻擊，即會造成台灣互聯網嚴重癱瘓的阻斷效果）。
 
 ??'direct access'問題
 
