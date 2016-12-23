@@ -1,9 +1,7 @@
 ### Surveillance　監控
 [EFF 拉美跨國比較研究](https://necessaryandproportionate.org/americas-reports/who-can-spy-on-us)
-#### Surveillance laws
-? （電信服務與網路服務）適用法律與處理程序
-? 政府主管機關（交通部郵電司/國家通訊傳播委員會）的職權劃分 
 
+#### Surveillance laws
 Are there laws or legal provisions that allow the surveillance of communications – internet and telephonic?
 - Under what circumstances can surveillance take place?
 
@@ -11,51 +9,11 @@ Are there laws or legal provisions that allow the surveillance of communications
 
 - Do the laws cover bulk interception?
 
-通訊保障及監察法　依**法務部片面**之限縮解釋，其在數位與電信監控上規範與保障對像，僅限於:「利用電信設備發送、儲存、傳輸或接收符號、文字、影像、聲音或其他信息之有線及無線電信。」而網際網路平臺提供者(Internet Platform Provider,IPP)、網際網路內容提供者(Internet Content Provider,ICP)、網際應用服務提供者(Application Service Provider,ASP),因非屬電信法第2條第5款所稱之電信事業,....調取時自無需適用通保法調取通信紀錄之相關規定。從法務部這份解釋函可推斷，行政機關對於Over the Top (OTT) communications（如skype, facebook message, line）主張無須採《通保法》的法官保留原則，警檢單位可以主觀認定”符合“犯罪嫌疑要件成立後，逕向網路業者索取當事人之通訊內容與通訊元數據。
-(本土是否有法院判決推翻法務部的論點？)
-
-該函又稱：「網路公司經營之入口網站屬資訊服務業,所提供者尚**非屬電信法第2條第4款所稱電信服務**」
-
-電子郵件（網路通訊內容）：《通保法》僅約束「針對特定帳號,預定一定期間攔截、過濾將寄發或收受之郵件者」，「若係調取某特定帳號內業已寄發或收受之郵件情形,則非適用通保法而應依**刑事訴訟法**相關規定辦理」(註：走刑事訴訟法128「搜索」程序？)
-
-《警察職權行使法》第16條(能否可作為「資料提供」之法源依據？)：
-> 警察於其行使職權之目的範圍內，必要時，得依其他機關之請求，傳遞與個人有關之資料。其他機關亦得依警察之請求，傳遞其保存與個人有關之
-> 資料。
-> 前項機關對其傳遞個人資料之正確性，應負責任。
-
-[電信法]（http://law.moj.gov.tw/LawClass/LawAllIf.aspx?PCode=K0060001）：
-> 電信事業或其服務人員對於電信之有無及其內容，應嚴守秘密，退職人員，亦同。前項**依法律規定查詢者不適用之**；電信事業處理有關機關 (構) 查詢通信紀錄及使用者資料之作業程序，由電信總局訂定之。電信事業用戶查詢本人之通信紀錄，於電信事業之電信設備系統技術可行，並支付必要費用後，電信事業應提供之，不受第一項規定之限制；電信事業用戶查詢通信紀錄作業辦法，由電信總局訂定之。
-由《電信法》第７條規定觀之，其開了大門給所謂的「依法律規定查詢者」則電信業者則無守密與保護用戶個資私密之義務。
-
-
-傳統電信(硬體/公共資源事先審核取得執照，政府介入管束最多)：電話內容，簡訊
-
-網路服務（軟體/無需先取得核可執照）： Over the Top (OTT) communications -> both metadata contents of communications
-
-(online)tracking/ geo location
-
-司法院[核發通訊監察案件情形－線路種類]統計資料(http://www.judicial.gov.tw/juds/),目前依據「線路」種類進行的統計,共分作以下八類:(1)市話、手機門號;(2)行動通訊國際識別碼(IMEI);(3)國際行動用戶辨識碼(IMSI);(4)Hinet 非對稱數位用戶線路帳號(Hinet 之 ADSL 用戶帳號);(5)網路電話帳號(Skype);(6)電子郵件帳號(E-mail 帳號);(7)網際網路通訊協定(IP);(8)其他。==> 圖表整理
-
-國安單位與一般執法機關的規範與程序是否不同
-[國家情報工作法](http://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0020041)：該法問題－－情報機關的定義過於寬鬆（第３條），除國安單位外，> 行政院海岸巡防署、國防部政治作戰局、國防部憲兵指揮部、內政部警政署、內政部移民署及法務部調查局等機關（構），於其主管之有關國家情報事項範圍內，視同情報機關。而該法在第7條部份則規定在三種要件之下可進行情資情報收集分𥝚析：
-> 一、涉及國家安全或利益之大陸地區或外國資訊。
-> 二、涉及內亂、外患、洩漏國家機密、外諜、敵諜、跨國性犯罪或國內外恐怖份子之滲透破壞等資訊。
-> 三、其他有關總體國情、國防、外交、兩岸關係、經濟、科技、社會或重大治安事務等資訊。
-而對中華民國國民（指設有戶籍者），𢰨情報機關𧁈其應以專法規範，因目前尚無專法，故《通訊保障及監察法》等**相關法令**。
-而對外國人（含大陸地區人民）不但其保障規範闕如，還授權主管機關可𧁈對其實施查（約）訪。但此條法令充滿不明確性，容易造成情報機關任意解釋，不僅傷害外國人士的通訊言訊與隱私保護，且可能擴權而造成其對本國國民𠝥在跨國通訊上的介入監控。
-
-??'direct access'問題
-
 Are there directives/orders from the executive (president, royalty, prime minister) authorizing interception or access by law enforcement or authorized authorities? Under what circumstances can these powers be used?
 
 Are there are any **bills that are currently being considered** that would have an effect on privacy and surveillance (for example, expanding the investigative powers of various government agencies)?
 
-台灣《資通安全法草案》、《數位滙流法？》
-
-（註：從PI與相關在地合作團體於UN UPR/ICCPR 審查提交的內容來推斷，此部份可能其觀察預測該國近期隱法治動態的重點範圍）
-
 #### Surveillance actors
-
 i. Intelligence/security agencies What intelligence/security agencies are empowered by law to monitor communications?
 
  - Under which law(s) do they operate? What are the limitations to the communications they. can monitor?
@@ -65,14 +23,6 @@ i. Intelligence/security agencies What intelligence/security agencies are empowe
 ii. Law enforcement What law enforcement agencies are empowered by the law to monitor communications? For example, does this include the police, serious crime agenices, local/state police, tax inspectors, local councils, anti-corruption agencies? Under which law(s) do they operate?
 
  - What are the limitations to the communications they can monitor?
-
-可「下令」執行電信通訊監控的行政機關部門：＝》《國家情報工作法》第3條之授權：除國安單位外，行政院海岸巡防署、國防部政治作戰局、國防部憲兵指揮部、內政部警政署、內政部移民署及法務部調查局等機關（構）。
-
-「受令」協助執行電話電信網路監控的行為者：電信網路的主管機關（交通部郵電司、NCC？）、電信業者、網路連線服務供應商ISP、網路內容供應商ICP,OTT服務商等。 
-
-#### 台灣本地主要電信業者/ISP 介紹
-
-[台灣網際網路交換中心上列出之ＩＳＰ業者」（http://www.twix.net/member.html），目前共有１９家。而根據哈佛大學2011年發佈的[全球網𪆽路複雜程度研究報告]（http://cyber.harvard.edu/netmaps/geo_map_home.php?cc=TW）(complexity of the network of autonomous systems within the country),台灣在全球１５６個國家內，其複雜度排名倒數第四。這個數字意謂著，由少數的ＩＳＰ（ＡＳ）上網供應者提供了台灣國內𦄓𦄓𦄓絕大比例上網用戶的連線需求。換言之，若欲對於網路活動進行監控，𨪱其容易度相對簡單；從防禦角度來看，敵對方也更容對ＩＳＰ（ＡＳ）發動集中攻擊而造成網內生態嚴重的癱瘓斷網。
 
 #### Surveillance capabilities
 What do we know about the technical surveillance capabilities of the country? Ways of answering this include looking at specific examples, eg what requests have come to light for the quote/purchase/delivery of surveillance technologies?
@@ -98,3 +48,46 @@ Are there any interesting cases where courts have ruled on privacy, or cases pen
 #### Examples of surveillance
 
 Are there any examples of surveillance that have come to light, either through the courts or has been publically reported? Who reported it, who conducted the surveillance and do they have a lawful authority to do so, who was/were the target(s), what was subject to surveillance (devices - phones and computers, but also type of data: text, phone calls, emails, etc.), what came out of it, if anything?
+
+台灣監控情況
+==========
+### 法規與行政作為
+依前述憲法保障與批淮的聯合國人權公約，人民有「祕密通訊之自由」/私人生活不得無故干援，行政部門若欲展開監聽監控，對人民隱秈權利予以侵害，須有正常充份正常理由，手段符合比列原則，且應依法律規定而行之。
+
+吾人此刻討論「監控」之行為，可再依「監控標的物」分區為：人身、電信通聯、郵件監控、互聯網監控等四大類型。而台灣現行的監控法制，主要依《通訊保障及監察法》(後稱《通保法》)規定辦理。台灣在1999年通過《通保法》，此法規定在某些符合刑法本刑三年以上的犯罪行為，警察與檢察官方可向法院提出監聽票聲請，經法官審核許可後，才可執行監聽，每次不得逾30日。然該法僅管束其中電信通聯與往來郵件，而人身追踪跟監或互聯網上的行為記錄，並無明確的法令規範對可其進行監控的修件、程序與當事人相關救濟問責。
+
+進一步觀之：《通保法》主要管轄的電信資訊，又可分為：電信通勤記錄與電信用戶個人資料二種資料。前者又可區分為：通訊監察與通信調取。簡單來說，「通訊監察」指的是掛線路門號的即時電信通訊側錄，而「通信調取」則為對用戶利用電信服務所産生的元數據（metadata）等通信記錄進行資料調取。對於此二者電信通勤記錄，依（《通保法》１１-1條規定，符合刑法３年以上之犯罪，始可向法官聲請，但若為本刑１０年以上重罪，則由檢察官發監聽票即可（《通保法》１１－１條）。從司法院整理的監察案件統計資料中，電信用戶個人資料也算是「通信調取」的一種項目但通常會與通聯記錄一起合併聲請，故難以僅從「用戶個人資料」的統計中察看出任何意義。此外，法務部主張「電信用戶使用資料之調取」無須受《通保法》約束，故用戶個資的保障處於[法令規範上混頓不明狀態](http://www.follaw.tw/f-comment/f02/8389/)。
+
+人身監控
+郵件監控(監所檢查信件，未成年者等問題)
+
+互聯網監控（不明的法制狀態）
+《通保法》所含蓋的範圍之所以未包括今日人際通訊中使用量最大的互聯網通訊，因為目前行政部門法務部**片面之限縮解釋**，該法在數位與電信監控上規範與保障對像，僅限於:「利用電信設備發送、儲存、傳輸或接收符號、文字、影像、聲音或其他信息之有線及無線電信。」而網際網路平臺提供者(Internet Platform Provider,IPP)、網際網路內容提供者(Internet Content Provider,ICP)、網際應用服務提供者(Application Service Provider,ASP),**非屬電信法第2條第5款所稱之電信事業**,....調取時自無需適用通保法調取通信紀錄之相關規定。從執法者此種見解觀點可推斷，行政機關對於Over the Top (OTT) communications（如skype, facebook message, line）均主張無須採《通保法》的法官保留原則，警檢單位主觀認定「符合」犯罪嫌疑要件成立後，逕向網路業者索取當事人帳戶之個人使用資料、通訊內容存檔與通訊活動的元數據。
+
+進一步從上稱[電信法]（http://law.moj.gov.tw/LawClass/LawAllIf.aspx?PCode=K0060001） 觀之：其雖規定：「電信事業或其服務人員對於電信之有無及其內容，應嚴守秘密，退職人員，亦同。前項**依法律規定查詢者不適用之**；電信事業處理有關機關 (構) 查詢通信紀錄及使用者資料之作業程序，由電信總局訂定之。」（《電信法》第７條）。這條法規開了一扇大門，讓所謂的「依法律規定查詢者」，電信業者則無守密與保護用戶個資私密之義務。
+
+台灣雖有《個人資料保護法》作為對公務機關與非公務機關在「蒐集、處理及利用」個人資料上予以法令規範，避免人格權受侵害。然而該法卻以告之同意將**妨害公務機關執行法定職務**之規定，讓許多公務機關主張其對互聯網監控之用戶使用資料收集，仍為執行其法定職務，而大開了《個資法》原本欲保護個資合理使用的保護後門。
+
+除了行政部門擴權解釋其無須依法即可對人民在互聯網之個人資料與通訊記錄進行取調監控外，國安體系的情報監控也是一大問題。前面所提的，皆指依《通保法》之「犯罪」聲請監察，由法官依職權核發。然而若以蒐集外國勢力或境外敵對勢力「情報」之必要者聲請監察，由國家情報機關首長（即國家安全局局長）核發，每次不得逾1年。
+
+《國家情報工作法》中不但對於「情報機關」的定義過於寬鬆（第３條），除國安單位外，行政院海岸巡防署、國防部政治作戰局、國防部憲兵指揮部、內政部警政署、內政部移民署及法務部調查局等機關（構），於其主管之有關國家情報事項範圍內，視同情報機關。此意謂這些行政機關都有權力主張其業務處理與國家情報事項有關，此等不明確法律定義，恐變成行政機關擴權進行不法之情報收集。該法另一大問題，則是對非本國公民權利侵害的隱憂。這不僅容易造成情報機關任意侵害外國人士的通訊隱密的基本人權保障，從互聯網本身即為開放流通現實來看，這修法令也將空白授權該情報機關對本國國民在跨國通訊上的介入監控。
+
+### 相關部門（執行/建置單位/監管單位）＝監控設施技術與能力
+法務部調查局通訊監察處與內政部警政署刑事局分別為擔任不同電信業者之監聽業務建置機關。其角色在監聽作業提供電信專業科技技術，負責與電信公司協商、討論、審核與確認其通訊系統具有配合執行通訊監察之功能，管理監察系統設備之建置及維運，受理各司法警察機關之監聽執行作業。其一向主張本身並不接觸監聽的通訊內容。
+
+在執行監聽過程中，如為偵查中尚未起訴案聿由檢察機關負責監督（法院亦得隨時派員監督執行狀況），而審判中案件則由法院監督。至於國家情報收集之監督，則為國安單位內部派員監察執行情形。目前作業上，仍是透過「通訊監察作業上線資料庫」連線查核系統，讓法官、檢察官可隨時上線抽查。依《通保法》規定，通訊監察結束後，應立即載明受監察人之姓名、住(居)所報由檢察官、綜理國家情報工作機關陳報法院通知受監察人。
+
+依司法院每年所發佈的[監統計資料](http://www.judicial.gov.tw/juds/),2015年法院新收了22000多件監聽聲請案與12000多件通信調取案件，前者法院的核可率約為7成，而後者核准比率88％。
+
+現行監察「線路」種類分為以下八類:(1)市話、手機門號;(2)行動通訊國際識別碼(IMEI);(3)國際行動用戶辨識碼(IMSI);(4)Hinet 非對稱數位用戶線路帳號(Hinet 之 ADSL 用戶帳號);(5)網路電話帳號(Skype);(6)電子郵件帳號(E-mail 帳號);(7)網際網路通訊協定(IP);(8)其他。其中數量以聲請(1)市話、手機門號即佔約90%(2)行動通訊國際識別碼(IMEI)佔8％。
+
+//###  互聯網ＩＳＰ與網路基礎建置
+[台灣網際網路交換中心上列出之[ＩＳＰ業者]（http://www.twix.net/member.html），目前共有１９家。根據哈佛大學2011年發佈的[全球網路複雜程度研究報告]（http://cyber.harvard.edu/netmaps/geo_map_home.php?cc=TW）(complexity of the network of autonomous systems within the country),台灣在全球１５６個國家內，其互聯網基礎設施的複雜度排名倒數第四。這個數字意謂著，台灣國內絕大比例上網用戶連線需求僅由少數的ＩＳＰ（ＡＳ）所掌控。換言之，若欲對於網路活動進行監控，其技術部署程度相對簡單；（從防禦角度來看，敵方若對大型ＩＳＰ發動攻擊，即會造成台灣互聯網嚴重癱瘓的阻斷效果）。
+
+??'direct access'問題
+
+### 立法修法進度
+台灣《資通安全法草案》、《數位滙流法？》
+（註：從PI與相關在地合作團體於UN UPR/ICCPR 審查提交的內容來推斷，此部份可能其觀察預測該國近期隱法治動態的重點範圍）
+
+//###是否有任何指標案件
