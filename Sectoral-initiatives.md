@@ -1,4 +1,9 @@
 ## Sectoral initiatives
+
+初過看過「第五階段電子化政府計畫數位政府」（2017～2020）內容，不知道在講什麼
+MyData ? 內容？ 包含什麼內容，（有無）其它目的使用的再授權機制？
+
+
 The purpose of this section is to explore in more detail the issues with regard to privacy and data protection in areas that are relevant to life in the and emerging in each country. This could be related to government schemes launched with lots of publicity; initiatives introduced without broad public knowledge; schemes in the public or private sector; or de facto examples in which privacy-related issues have emerged. Not all of these sectors will be of relevance to every country, and so select which seem like relevant or important issues. The level of detail we provide for each will vary as well as so we may want to prioritise those more relevant/important now, and provide more details in the future.
 
 For these sectors, it is most important to get across why these are relevant from a privacy or data protection perspective. It may be important to understand:
