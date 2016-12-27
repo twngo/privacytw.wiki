@@ -44,6 +44,7 @@ Are there any checks and balances mentioned in the text of the laws? Namely:
 
 #### Surveillance case law 指標司法個案
 Are there any interesting cases where courts have ruled on privacy, or cases pending　before a Court?
+如果司法個案與重大監控實例目前查不到，可以在這份留著作開放式的徵詢，歡迎「大家」提供具體案例
 
 #### Examples of surveillance
 
