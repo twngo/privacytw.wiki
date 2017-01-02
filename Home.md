@@ -3,9 +3,9 @@ Welcome to the privacytw wiki!
 其實草稿可以先放在維基頁耶～～（完全不熟github 線上操作）
 
 PI 問卷架構
-* [Constitution](https://github.com/twngo/privacytw/wiki/Constitution)
+* Constitution
 * [Surveillance](https://github.com/twngo/privacytw/wiki/Surveillance)
-* [Data Protection](https://github.com/twngo/privacytw/wiki/Data-protection)
+* Data Protection
 * [ID Schemes](https://github.com/twngo/privacytw/wiki/ID-schemes)
 * [Sectoral Initiatives](https://github.com/twngo/privacytw/wiki/Sectoral-initiatives)
 
