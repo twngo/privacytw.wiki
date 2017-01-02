@@ -6,7 +6,7 @@ PI 問卷架構
 * Constitution
 * [Surveillance](https://github.com/twngo/privacytw/wiki/Surveillance)
 * Data Protection
-* [ID Schemes](https://github.com/twngo/privacytw/wiki/ID-schemes)
+* ID Schemes
 * [Sectoral Initiatives](https://github.com/twngo/privacytw/wiki/Sectoral-initiatives)
 
 其它雜亂的連結筆記先丟在[bookmarks](https://github.com/twngo/privacytw/wiki/bookmarks)
